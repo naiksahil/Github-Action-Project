@@ -1,17 +1,17 @@
-name: first workflow on github
-on: workflow_dispatch
+name: creating 1st yaml file
+on: push
 
 jobs:
-  firstjob:
-    runs-on: ubuntu-latest 
-    steps:
-      - name: first step 
-        run: echo "Hello World"
-  secondjob:
+  task1:
     runs-on: ubuntu-22.04
-    needs: firstjob
     steps:
-      - name: second step
-        run : echo "Hello World from second job"
-  
-      
+      - name: code checkout
+        uses: actions/checkout@v3
+      - name: install node js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 18
+      - name: Printing that node js is installed
+        run: sudo node --version
+        
+          
