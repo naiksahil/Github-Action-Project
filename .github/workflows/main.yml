@@ -9,6 +9,7 @@ jobs:
         run: echo "Hello World"
   secondjob:
     runs-on: ubuntu-22.04
+    needs: firstjob
     steps:
       - name: second step
         run : echo "Hello World from second job"
