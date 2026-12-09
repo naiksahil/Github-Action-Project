@@ -1,1 +1,19 @@
+name: first-work-flow
+on: workflow_dispatch
 
+jobs:
+  first-job:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Printing Hello World
+        run : echo "Hello World"
+      - name: Printing bye
+        run: echo "Bye"
+        
+  Second-job:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Bye
+        run : echo "Byeee"
+      - name: Printing bye
+        run: echo "Bye"
